@@ -1,0 +1,7 @@
+/.well-known/xrp-ledger.toml
+  Content-Type: application/toml; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=0, must-revalidate
+
+/EUROPEFREE.png
+  Access-Control-Allow-Origin: *
