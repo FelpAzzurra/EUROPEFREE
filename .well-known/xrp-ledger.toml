@@ -1,0 +1,14 @@
+# FREE EUROPE
+[[ACCOUNTS]]
+address = "rE36V2pnf5Tq1bFPUUbynZDZJrs9Jj1BEB"
+desc = "FREE EUROPE issuer"
+
+[[ISSUERS]]
+address = "rE36V2pnf5Tq1bFPUUbynZDZJrs9Jj1BEB"
+name = "Free Europe"
+
+[[TOKENS]]
+issuer = "rE36V2pnf5Tq1bFPUUbynZDZJrs9Jj1BEB"
+currency = "EUROPEFREE"
+name = "Free Europe"
+icon = "https://raw.githubusercontent.com/FelpAzzurra/EUROPEFREE/main/EUROPEFREE.png"
